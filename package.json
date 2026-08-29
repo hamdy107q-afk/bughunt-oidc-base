@@ -1,0 +1,8 @@
+{
+  "name": "bughunt-oidc-base",
+  "private": true,
+  "scripts": {
+    "format:check": "echo skip",
+    "typecheck": "echo skip"
+  }
+}
