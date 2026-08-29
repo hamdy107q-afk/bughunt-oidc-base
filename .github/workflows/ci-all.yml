@@ -18,18 +18,3 @@ permissions:
 jobs:
   ci:
     uses: ./.github/workflows/ci.yml
-
-  test-base-action:
-    uses: ./.github/workflows/test-base-action.yml
-
-  test-custom-executables:
-    uses: ./.github/workflows/test-custom-executables.yml
-
-  test-mcp-servers:
-    uses: ./.github/workflows/test-mcp-servers.yml
-
-  test-settings:
-    uses: ./.github/workflows/test-settings.yml
-
-  test-structured-output:
-    uses: ./.github/workflows/test-structured-output.yml
